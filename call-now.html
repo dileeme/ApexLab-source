@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Workflow Review: CoreLease by ApexLab Automation</title>
+<meta name="description" content="Book a 15-minute workflow review with ApexLab Automation and get a custom quote for CoreLease.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo" aria-label="ApexLab Automation home">
+      <svg viewBox="0 0 48 48" role="img" aria-label="ApexLab Automation logo, an orange gradient four-point star">
+        <defs>
+          <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FF6B35"/>
+            <stop offset="100%" stop-color="#FF8C42"/>
+          </linearGradient>
+        </defs>
+        <path d="M24 2 C25 14 27 21 40 24 C27 27 25 34 24 46 C23 34 21 27 8 24 C21 21 23 14 24 2 Z" fill="url(#starGrad)"/>
+      </svg>
+      <span>apexlab automation</span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html#platform">Platform</a></li>
+        <li><a href="index.html#solutions">Solutions</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="index.html#faq">FAQs</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="index.html" class="btn btn-outline btn-sm">Back to Site</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="call-hero">
+    <div class="container" data-reveal>
+      <h1>Book a 15-Minute Workflow Review</h1>
+      <p>Tell us about your organization and we'll follow up with a custom quote for CoreLease.</p>
+    </div>
+  </section>
+
+  <section class="form-section section-white">
+    <div class="container">
+      <form class="call-form" id="quoteForm" novalidate data-reveal>
+        <div class="form-group">
+          <label for="fullName">Full Name <span class="required">*</span></label>
+          <input type="text" id="fullName" name="fullName" autocomplete="name" aria-describedby="fullNameError" required>
+          <p class="error-msg" id="fullNameError" role="alert">Please enter your full name.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="orgName">Organization Name <span class="required">*</span></label>
+          <input type="text" id="orgName" name="orgName" autocomplete="organization" aria-describedby="orgNameError" required>
+          <p class="error-msg" id="orgNameError" role="alert">Please enter your organization name.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="orgSize">Organization Size <span class="required">*</span></label>
+          <select id="orgSize" name="orgSize" aria-describedby="orgSizeError" required>
+            <option value="">Select a range</option>
+            <option value="1-10">1–10 units</option>
+            <option value="11-50">11–50 units</option>
+            <option value="51-200">51–200 units</option>
+            <option value="201-1000">201–1,000 units</option>
+            <option value="1000+">1,000+ units</option>
+          </select>
+          <p class="error-msg" id="orgSizeError" role="alert">Please select an organization size.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number <span class="required">*</span></label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="e.g. +1 555 123 4567" aria-describedby="phoneError" required>
+          <p class="error-msg" id="phoneError" role="alert">Please enter a valid phone number.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span class="required">*</span></label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="you@company.com" aria-describedby="emailError" required>
+          <p class="error-msg" id="emailError" role="alert">Please enter a valid email address.</p>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Book My Workflow Review</button>
+        <p class="form-note">We'll be in touch within one business day. No spam, ever.</p>
+      </form>
+
+      <div class="success-state" id="successState">
+        <div class="check-circle" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <h2>Thanks. We'll be in touch within one business day.</h2>
+        <p>Your request has been received. A member of the ApexLab Automation team will reach out shortly.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="index.html" class="logo" aria-label="ApexLab Automation home">
+        <svg viewBox="0 0 48 48" role="img" aria-label="ApexLab Automation logo">
+          <path d="M24 2 C25 14 27 21 40 24 C27 27 25 34 24 46 C23 34 21 27 8 24 C21 21 23 14 24 2 Z" fill="url(#starGrad)"/>
+        </svg>
+        <span>apexlab automation</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="index.html#platform">Platform</a></li>
+        <li><a href="index.html#solutions">Solutions</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="index.html#faq">FAQs</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+      </ul>
+    </div>
+    <p class="footer-bottom">&copy; 2026 ApexLab Automation. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/call-now.js"></script>
+</body>
+</html>

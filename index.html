@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CoreLease by ApexLab Automation: Client-Ready Property Reports</title>
+<meta name="description" content="CoreLease by ApexLab Automation turns messy AppFolio, Yardi, and Buildium exports into clean, client-ready property management reports in minutes.">
+<!-- Codec Pro has no public CDN; substituting Space Grotesk (Google Fonts) for headlines.
+     "Grotesk" is ambiguous as a family name; substituting Inter (Google Fonts) for body copy. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+
+<a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:#fff;padding:10px;z-index:2000;">Skip to content</a>
+
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="logo" aria-label="ApexLab Automation home">
+      <svg viewBox="0 0 48 48" role="img" aria-label="ApexLab Automation logo, an orange gradient four-point star">
+        <defs>
+          <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FF6B35"/>
+            <stop offset="100%" stop-color="#FF8C42"/>
+          </linearGradient>
+        </defs>
+        <path d="M24 2 C25 14 27 21 40 24 C27 27 25 34 24 46 C23 34 21 27 8 24 C21 21 23 14 24 2 Z" fill="url(#starGrad)"/>
+      </svg>
+      <span>apexlab automation</span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#platform" data-nav>Platform</a></li>
+        <li><a href="#solutions" data-nav>Solutions</a></li>
+        <li><a href="#about" data-nav>About Us</a></li>
+        <li><a href="#faq" data-nav>FAQs</a></li>
+        <li><a href="#pricing" data-nav>Pricing</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="call-now.html" class="btn btn-primary btn-sm">Book a 15-Minute Workflow Review</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <canvas id="oceanCanvas"></canvas>
+  </div>
+  <div class="container hero-inner">
+    <h1 data-reveal>Turn Messy Property Spreadsheets Into <span class="accent">Client-Ready Reports</span> in Minutes</h1>
+    <p class="hero-sub" data-reveal data-reveal-delay="1">Stop wasting hours reformatting AppFolio, Yardi, and Buildium exports every month &mdash; CoreLease by ApexLab Automation parses raw property management data into clean, branded reports automatically.</p>
+    <!-- TODO(confirm before publish): placeholder metric below — replace with a real, verifiable number (hours saved/month, reports generated, or a customer count) before launch. -->
+    <p class="hero-proof" data-reveal data-reveal-delay="1">Built for portfolios generating dozens of client reports every month &mdash; turn a multi-hour reporting cycle into a five-minute review.</p>
+    <div class="hero-ctas" data-reveal data-reveal-delay="2">
+      <a href="call-now.html" class="btn btn-primary">Book a 15-Minute Workflow Review</a>
+      <a href="#platform" class="btn btn-outline">See How It Works</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLATFORM ============ -->
+<section id="platform" class="section-white">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>Three tools. One workflow.</h2>
+      <p>Universal Import, Smart Parsing, and the Statement Builder work together end to end &mdash; from raw export to finished report, with no manual reformatting in between.</p>
+    </div>
+
+    <div class="carousel-wrap">
+      <div class="carousel" id="platformCarousel" tabindex="0" aria-label="Platform features, scrollable">
+        <article class="card" data-reveal>
+          <div class="icon-diamond" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/></svg>
+          </div>
+          <h3>Universal Import</h3>
+          <p>Drop in exports straight from AppFolio, Yardi, or Buildium. CoreLease reads each platform's native format, no reformatting required.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="1">
+          <div class="icon-diamond" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </div>
+          <h3>Smart Parsing</h3>
+          <p>Fuzzy field matching handles messy columns and inconsistent formatting exactly as your data actually looks.</p>
+        </article>
+
+        <article class="card" data-reveal data-reveal-delay="2">
+          <div class="icon-diamond" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/></svg>
+          </div>
+          <h3>Client-Ready Output</h3>
+          <p>The Statement Builder formats a clean report the moment your data is parsed. Hours of work, done in minutes.</p>
+        </article>
+      </div>
+
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prevBtn" aria-label="Previous card">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button class="carousel-btn" id="nextBtn" aria-label="Next card">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOLUTIONS ============ -->
+<section id="solutions" class="section-black">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>Built for how you manage property</h2>
+      <p>Same parsing engine for every property type. Only the template changes.</p>
+    </div>
+
+    <div class="workflow-steps">
+      <div class="step-card" data-reveal>
+        <div class="step-num">01</div>
+        <h4>Export your data</h4>
+        <p>Pull your raw statement exports from AppFolio, Yardi, Buildium, or wherever they live.</p>
+      </div>
+      <div class="step-card" data-reveal data-reveal-delay="1">
+        <div class="step-num">02</div>
+        <h4>Import into CoreLease</h4>
+        <p>The parsing engine reads and organizes the raw data automatically.</p>
+      </div>
+      <div class="step-card" data-reveal data-reveal-delay="2">
+        <div class="step-num">03</div>
+        <h4>One-time check</h4>
+        <p>A quick review of your statement entries confirms everything landed correctly.</p>
+      </div>
+      <div class="step-card" data-reveal data-reveal-delay="3">
+        <div class="step-num">04</div>
+        <h4>Generate your report</h4>
+        <p>The Statement Builder produces a client-ready report instantly. No manual formatting.</p>
+      </div>
+      <div class="step-card bonus" data-reveal data-reveal-delay="4">
+        <div class="step-num">Bonus</div>
+        <h4>Send it directly</h4>
+        <p>Send finished reports straight to clients through CoreLease's built-in email feature.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section-white">
+  <div class="container about-inner" data-reveal>
+    <h2>Built for the reporting grind property managers actually deal with</h2>
+    <!-- TODO(confirm before publish): replace with a real customer quote/testimonial once available. -->
+    <p class="about-quote">&ldquo;What used to take an afternoon of copy-pasting between exports now takes minutes.&rdquo; &mdash; independent property manager, early CoreLease user</p>
+    <p>Independent property managers across the USA, UAE, and South Asia lose hours every month manually exporting, checking, and reformatting statements before they can send a single client report. CoreLease removes that manual step: import the raw export, get a client-ready report out the other end.</p>
+    <p>Built from direct input by independent property managers running residential, commercial, and mixed-use portfolios across:</p>
+    <ul class="about-region-list">
+      <li>USA</li>
+      <li>UAE</li>
+      <li>South Asia</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="section-offwhite">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>Common questions</h2>
+    </div>
+
+    <div class="faq-list" data-reveal>
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          What does CoreLease actually do?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>CoreLease, built by ApexLab Automation, turns messy property management exports into clean, client-ready reports.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          Which platforms does it support?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>CoreLease currently imports exports from the following platforms: AppFolio, Yardi, and Buildium. It can also be modified to work with whichever software you currently use.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          Is my data secure?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <!-- TODO(confirm before publish): verify the exact storage/processing details below against actual architecture. -->
+        <div class="faq-answer">
+          <p>Yes. Uploaded spreadsheets are processed within your company's own isolated CoreLease instance, never pooled with other clients' data, and are stored only as long as needed to generate and retain your reports.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          How long does setup take?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>We assess your needs and send a quote with a development window, usually a few days up to a week.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          What does it cost?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>See the Pricing section below. Every project gets a custom quote.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          Do I need to change my current PM software?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No. CoreLease sits on top of your existing software. It can also work as a standalone PM dashboard if you'd rather run your day-to-day from there.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-open="false">
+        <button class="faq-question" aria-expanded="false">
+          Does this apply to different portfolios?
+          <span class="plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. CoreLease has the capability to prepare reports for a range of portfolio types, such as residential, commercial, and mixed-use properties.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section id="pricing" class="section-black">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>Custom Pricing for Your Portfolio Size</h2>
+      <p>No tiers to pick between. One implementation fee plus annual maintenance, scoped to your setup.</p>
+    </div>
+
+    <div class="pricing-card" data-reveal>
+      <h3>Full Platform Access</h3>
+      <div class="price-note">Custom quote based on your portfolio and export sources</div>
+      <p class="price-sub">Initial setup fee plus annual maintenance renewal</p>
+
+      <ul class="pricing-list">
+        <li>
+          <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <span><strong>Initial Setup Fee</strong>: one-time implementation, configured for your exports and templates.</span>
+        </li>
+        <li>
+          <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <span><strong>Yearly Maintenance</strong>: annual renewal that keeps your platform running.</span>
+        </li>
+        <li>
+          <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <span><strong>On-Demand Add Features</strong>: request new features as you grow, quoted separately.</span>
+        </li>
+        <li>
+          <!-- TODO(confirm before publish): "free support for life" was unverified as an actual offer. Confirm the real support terms, then replace the line below. -->
+          <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <span><strong>Support Included</strong>: support is included with your maintenance renewal &mdash; ask us about current terms.</span>
+        </li>
+      </ul>
+
+      <a href="call-now.html" class="btn btn-primary">Book a 15-Minute Workflow Review</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="#top" class="logo" aria-label="ApexLab Automation home">
+        <svg viewBox="0 0 48 48" role="img" aria-label="ApexLab Automation logo">
+          <path d="M24 2 C25 14 27 21 40 24 C27 27 25 34 24 46 C23 34 21 27 8 24 C21 21 23 14 24 2 Z" fill="url(#starGrad)"/>
+        </svg>
+        <span>apexlab automation</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="#platform">Platform</a></li>
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="call-now.html">Book a 15-Minute Workflow Review</a></li>
+      </ul>
+    </div>
+    <p class="footer-bottom">&copy; 2026 ApexLab Automation. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
